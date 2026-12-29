@@ -1,0 +1,121 @@
+* {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+}
+
+body {
+     font-family: sans-serif;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     min-height: 100vh;
+     gap: 20px;
+     background-color: #f4f4f9;
+     color: #1a1a1a;
+}
+
+.controls {
+     display: flex;
+     gap: 12px;
+}
+
+.btn {
+     padding: 10px 18px;
+     font-size: 0.95rem;
+     font-weight: 600;
+     cursor: pointer;
+     border: 2px solid #1a1a1a;
+     border-radius: 8px;
+     background-color: #1a1a1a;
+     color: #ffffff;
+     transition: all 0.15s ease;
+}
+
+.btn:hover {
+     background-color: #333333;
+}
+
+.btn-secondary {
+     background-color: transparent;
+     color: #1a1a1a;
+}
+
+.btn-secondary:hover {
+     background-color: #e5e5ea;
+}
+
+/* Highlight when Eraser is active */
+.btn.active {
+     background-color: #b4b2f5;
+     color: #1a1a1a;
+}
+
+#container {
+     box-sizing: content-box;
+     display: flex;
+     flex-wrap: wrap;
+     width: 600px;
+     height: 600px;
+     background-color: #ffffff;
+     border: 2px solid #1a1a1a;
+}
+
+.grid-square {
+     border: 1px solid #eeeeee;
+}
+
+/* Custom Modal Styling */
+dialog {
+     margin: auto;
+     padding: 28px;
+     border: 2px solid #1a1a1a;
+     border-radius: 16px;
+     background-color: #ffffff;
+     box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+     width: 320px;
+     text-align: center;
+}
+
+dialog::backdrop {
+     background-color: rgba(26, 26, 26, 0.55);
+     backdrop-filter: blur(2px);
+}
+
+dialog h2 {
+     margin-bottom: 8px;
+     font-size: 1.3rem;
+}
+
+dialog p {
+     font-size: 0.95rem;
+     margin-bottom: 16px;
+     color: #4b5563;
+}
+
+#size-input {
+     width: 100%;
+     padding: 10px;
+     font-size: 1.1rem;
+     text-align: center;
+     border: 2px solid #1a1a1a;
+     border-radius: 8px;
+     margin-bottom: 8px;
+}
+
+.error-text {
+     color: #dc2626;
+     font-size: 0.85rem;
+     min-height: 18px;
+     margin-bottom: 12px;
+}
+
+.modal-actions {
+     display: flex;
+     gap: 10px;
+}
+
+.modal-actions .btn {
+     flex: 1;
+}
